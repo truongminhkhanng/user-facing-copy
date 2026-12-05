@@ -2,7 +2,7 @@
 
 An AI agent skill that turns informal briefs into clear, professional product copy. It follows the product’s audience, voice, terminology, and locale, and can be used with any language or region.
 
-[Open or download SKILL.md](https://github.com/truongminhkhanng/user-facing-copy/blob/skills/user-facing-copy/SKILL.md)
+[Open or download SKILL.md](./SKILL.md)
 
 ## When to use it
 
@@ -29,7 +29,7 @@ These examples illustrate the approach. Use the terminology, limits, and actions
 
 ## Use it with an AI agent
 
-1. Download the original [`SKILL.md`](https://raw.githubusercontent.com/truongminhkhanng/user-facing-copy/refs/heads/skills/user-facing-copy/SKILL.md).
+1. Download the original [`SKILL.md`](https://raw.githubusercontent.com/truongminhkhanng/user-facing-copy/refs/heads/main/SKILL.md).
 2. If your agent supports skills, put the file in a skill folder named `user-facing-copy` using your agent’s setup instructions. You can also attach the file to a task and ask the agent to follow it.
 3. Give the agent the screen or flow, your brief, and the relevant product context. Include the target locale if it is unclear from the project.
 
